@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Online Resume - Teerawong Srไปfa, Computer Science Student and Software Developer Intern">
+<title>Teerawong Srifa | Online Resume</title>
+<style>
+:root{--bg:#f4f6fb;--card:#fff;--ink:#172033;--muted:#687386;--accent:#4169e1;--accent2:#7c5cff;--line:#e8ebf2;--soft:#eef2ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,"Noto Sans Thai",Tahoma,Arial,sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}.topbar{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.9);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{max-width:1080px;margin:auto;padding:13px 22px;display:flex;align-items:center;justify-content:space-between;gap:15px}.brand{font-weight:800;letter-spacing:.3px}.brand span{color:var(--accent)}
+.actions{display:flex;align-items:center;gap:8px}.lang{border:1px solid var(--line);background:white;border-radius:999px;padding:8px 15px;font-weight:700;cursor:pointer;color:var(--muted)}.lang.active{background:var(--ink);color:white;border-color:var(--ink)}
+main{max-width:1080px;margin:38px auto;padding:0 22px 60px}.hero{background:linear-gradient(125deg,#172033,#283b68 65%,#5145a5);color:#fff;border-radius:26px;padding:42px;display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center;box-shadow:0 18px 50px rgba(31,45,85,.16)}
+.eyebrow{font-size:.78rem;text-transform:uppercase;letter-spacing:2px;color:#b9c8ff;font-weight:800}.hero h1{font-size:clamp(2rem,5vw,3.35rem);line-height:1.12;margin:10px 0}.role{font-size:1.1rem;color:#d7def5;margin:0 0 18px}.contact{display:flex;flex-wrap:wrap;gap:10px 18px;color:#e5eaff;font-size:.93rem}.contact a:hover{text-decoration:underline}
+.avatar{width:166px;height:166px;border-radius:50%;object-fit:cover;border:5px solid rgba(255,255,255,.75);background:#fff;box-shadow:0 8px 30px #10182d66}
+.grid{display:grid;grid-template-columns: minmax(0, .82fr) minmax(0,1.5fr);gap:22px;margin-top:22px}.column{display:grid;align-content:start;gap:22px}.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:0 8px 28px rgba(26,39,72,.045)}
+h2{font-size:1.08rem;margin:0 0 17px;display:flex;align-items:center;gap:10px}h2:before{content:"";width:5px;height:21px;border-radius:5px;background:linear-gradient(var(--accent),var(--accent2))}
+.item{margin:0 0 19px}.item:last-child{margin-bottom:0}.item h3{font-size:1rem;margin:0 0 3px}.sub{color:var(--accent);font-size:.9rem;font-weight:700}.muted{color:var(--muted);font-size:.92rem}.item p{margin:7px 0 0}.taglist{display:flex;flex-wrap:wrap;gap:8px}.tag{background:var(--soft);color:#354a9b;padding:6px 10px;border-radius:8px;font-size:.84rem;font-weight:650}
+ul{padding-left:19px;margin:7px 0 0;color:var(--muted);font-size:.92rem}li{margin:3px 0}.project{padding-bottom:17px;border-bottom:1px solid var(--line);margin-bottom:17px}.project:last-child{padding:0;margin:0;border:0}.stack{font-size:.83rem;color:var(--accent);font-weight:700;margin-top:8px}.footer{text-align:center;color:var(--muted);font-size:.85rem;padding:25px 0 0}
+[hidden]{display:none!important}
+@media(max-width:760px){main{margin:22px auto;padding:0 14px 40px}.hero{padding:28px 23px;grid-template-columns:1fr;text-align:center}.avatar{grid-row:1;width:128px;height:128px;margin:auto}.contact{justify-content:center}.grid{grid-template-columns:1fr}.nav{padding:11px 14px}.card{padding:21px}}
+@media print{.topbar{display:none}body{background:white}.hero,.card{box-shadow:none;break-inside:avoid}main{margin:0 auto}.grid{gap:12px}}
+</style>
+</head>
+<body>
+<header class="topbar"><nav class="nav"><div class="brand">MY<span>RESUME</span></div><div class="actions"><button class="lang active" id="thBtn" type="button" onclick="setLanguage('th')">TH</button><button class="lang" id="enBtn" type="button" onclick="setLanguage('en')">EN</button></div></nav></header>
+<main>
+<section class="hero">
+ <div>
+  <div class="eyebrow" data-th="ONLINE RESUME" data-en="ONLINE RESUME">ONLINE RESUME</div>
+  <h1 data-th="ธีรวงศ์ ศรีฟ้า" data-en="TEERAWONG SRIFA">ธีรวงศ์ ศรีฟ้า</h1>
+  <p class="role" data-th="นักศึกษาวิทยาการคอมพิวเตอร์ | Software Developer Intern" data-en="Computer Science Student | Software Developer Intern">นักศึกษาวิทยาการคอมพิวเตอร์ | Software Developer Intern</p>
+  <div class="contact"><a href="tel:0639370189">☎ 063-937-0189</a><a href="mailto:teeravong.sri@rmutto.ac.th">✉ teeravong.sri@rmutto.ac.th</a></div>
+ </div>
+ <img class="avatar" src="profile.webp" alt="Profile photo of Teerawong Srifa">
+</section>
+<div class="grid">
+ <aside class="column">
+  <section class="card">
+   <h2 data-th="ประวัติการศึกษา" data-en="Education">ประวัติการศึกษา</h2>
+   <div class="item"><h3 data-th="มหาวิทยาลัยเทคโนโลยีราชมงคลตะวันออก" data-en="Rajamangala University of Technology Tawan-ok">มหาวิทยาลัยเทคโนโลยีราชมงคลตะวันออก</h3><div class="sub" data-th="วิทยาเขตบางพระ" data-en="Bang Phra Campus">วิทยาเขตบางพระ</div><p class="muted" data-th="วิทยาศาสตรบัณฑิต (วท.บ.) สาขาวิชาวิทยาการคอมพิวเตอร์ | คณะวิทยาศาสตร์และเทคโนโลยี" data-en="Bachelor of Science (B.Sc.), Computer Science | Faculty of Science and Technology">วิทยาศาสตรบัณฑิต (วท.บ.) สาขาวิชาวิทยาการคอมพิวเตอร์ | คณะวิทยาศาสตร์และเทคโนโลยี</p><ul><li data-th="คาดว่าจะสำเร็จการศึกษา: 2572" data-en="Expected Graduation: 2029">คาดว่าจะสำเร็จการศึกษา: 2572</li><li data-th="เกรดเฉลี่ยสะสม: 2.08" data-en="Cumulative GPA: 2.08">เกรดเฉลี่ยสะสม: 2.08</li></ul></div>
+   <div class="item"><h3 data-th="วิทยาลัยเทคนิคบางแสน" data-en="Bangsaen Technical College">วิทยาลัยเทคนิคบางแสน</h3><div class="sub" data-th="ประกาศนียบัตรวิชาชีพชั้นสูง (ปวส.) สาขาวิชาไฟฟ้า" data-en="Higher Vocational Certificate (Electrical Engineering)">ประกาศนียบัตรวิชาชีพชั้นสูง (ปวส.) สาขาวิชาไฟฟ้า</div><ul><li data-th="ปีการศึกษา: 2568–2569" data-en="Academic Years: 2025–2026">ปีการศึกษา: 2568–2569</li><li data-th="เกรดเฉลี่ยสะสม: 3.89" data-en="Cumulative GPA: 3.89">เกรดเฉลี่ยสะสม: 3.89</li></ul></div>
+  </section>
+  <section class="card"><h2 data-th="ทักษะทางเทคนิค" data-en="Technical Skills">ทักษะทางเทคนิค</h2>
+   <div class="item"><h3 data-th="ภาษาโปรแกรม" data-en="Programming Languages">ภาษาโปรแกรม</h3><div class="taglist"><span class="tag">Python</span><span class="tag">C</span><span class="tag">C++</span></div></div>
+   <div class="item"><h3 data-th="เว็บและเฟรมเวิร์ก" data-en="Web Technologies">เว็บและเฟรมเวิร์ก</h3><div class="taglist"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Django</span></div></div>
+   <div class="item"><h3 data-th="ฐานข้อมูลและคลาวด์" data-en="Databases & Cloud">ฐานข้อมูลและคลาวด์</h3><div class="taglist"><span class="tag">MySQL</span><span class="tag">Firebase</span></div></div>
+   <div class="item"><h3 data-th="เครื่องมือพัฒนา" data-en="Development Tools">เครื่องมือพัฒนา</h3><div class="taglist"><span class="tag">AutoCAD</span><span class="tag">VS Code</span><span class="tag">PlatformIO</span></div></div>
+   <div class="item"><h3 data-th="ทักษะอื่น ๆ" data-en="Additional Skills">ทักษะอื่น ๆ</h3><p class="muted" data-th="พื้นฐานงานไฟฟ้า · การวิเคราะห์ข้อมูล" data-en="Basic Electrical Work · Data Analysis">พื้นฐานงานไฟฟ้า · การวิเคราะห์ข้อมูล</p></div>
+  </section>
+  <section class="card"><h2 data-th="ทักษะเสริมและภาษา" data-en="Additional Skills & Languages">ทักษะเสริมและภาษา</h2><ul><li data-th="ภาษาไทย: ภาษาแม่" data-en="Thai: Native">ภาษาไทย: ภาษาแม่</li><li data-th="ภาษาอังกฤษ: พอสื่อสารได้" data-en="English: Conversational">ภาษาอังกฤษ: พอสื่อสารได้</li></ul></section>
+ </aside>
+ <div class="column">
+  <section class="card"><h2 data-th="เป้าหมายการฝึกงาน" data-en="Career Objective">เป้าหมายการฝึกงาน</h2><p data-th="มุ่งเน้นการเรียนรู้และพัฒนาทักษะด้านการพัฒนาซอฟต์แวร์ พร้อมนำความรู้ด้านวิทยาการคอมพิวเตอร์มาประยุกต์ใช้ในการทำงานจริง" data-en="Motivated to learn and develop software development skills, while applying computer science knowledge in a professional work environment.">มุ่งเน้นการเรียนรู้และพัฒนาทักษะด้านการพัฒนาซอฟต์แวร์ พร้อมนำความรู้ด้านวิทยาการคอมพิวเตอร์มาประยุกต์ใช้ในการทำงานจริง</p><ul><li data-th="ตำแหน่งที่สนใจ: Software Developer Intern" data-en="Position of Interest: Software Developer Intern">ตำแหน่งที่สนใจ: Software Developer Intern</li><li data-th="ช่วงเวลาฝึกงาน: 22 มีนาคม – 22 พฤษภาคม 2570" data-en="Internship Availability: March 22 – May 22, 2027">ช่วงเวลาฝึกงาน: 22 มีนาคม – 22 พฤษภาคม 2570</li></ul></section>
+  <section class="card"><h2 data-th="โครงงานและผลงานทางวิชาการ" data-en="Projects">โครงงานและผลงานทางวิชาการ</h2>
+   <article class="project"><h3>BREATHE SYSTEM – <span data-th="ระบบตรวจวัดและแจ้งเตือนคุณภาพอากาศ" data-en="Air Quality Monitoring and Alert System">ระบบตรวจวัดและแจ้งเตือนคุณภาพอากาศ</span></h3><p class="muted" data-th="พัฒนาระบบตรวจวัดและเฝ้าระวังการรั่วไหลของก๊าซ LPG โดยใช้ ESP32-C3 ร่วมกับเซนเซอร์ MQ-6 สามารถตรวจวัดค่าก๊าซและแจ้งเตือนเมื่อพบค่าผิดปกติผ่าน Discord Webhook พร้อมระบบแจ้งเตือนด้วย LED และ Buzzer รับผิดชอบการพัฒนาโปรแกรมและการเชื่อมต่ออุปกรณ์" data-en="Developed an LPG gas leak monitoring system using an ESP32-C3 and an MQ-6 sensor. The system measures gas levels and sends alerts through a Discord Webhook when abnormal values are detected. It also provides LED and buzzer alerts. Responsible for software development and hardware integration.">พัฒนาระบบตรวจวัดและเฝ้าระวังการรั่วไหลของก๊าซ LPG โดยใช้ ESP32-C3 ร่วมกับเซนเซอร์ MQ-6 สามารถตรวจวัดค่าก๊าซและแจ้งเตือนเมื่อพบค่าผิดปกติผ่าน Discord Webhook พร้อมระบบแจ้งเตือนด้วย LED และ Buzzer รับผิดชอบการพัฒนาโปรแกรมและการเชื่อมต่ออุปกรณ์</p><div class="stack">C++ · ESP32-C3 · MQ-6 · PlatformIO · Discord Webhook</div></article>
+   <article class="project"><h3>Django + MQTT Messenger – <span data-th="เว็บแอปพลิเคชันรับส่งข้อความผ่าน MQTT" data-en="MQTT-Based Messaging Web Application">เว็บแอปพลิเคชันรับส่งข้อความผ่าน MQTT</span></h3><p class="muted" data-th="พัฒนา Web Application ด้วย Django สำหรับรับข้อมูลจาก MQTT Broker ผ่าน Topic ที่กำหนด พร้อมจัดเก็บข้อมูลลงฐานข้อมูล และออกแบบ User Interface ให้มีรูปแบบคล้ายแอปพลิเคชัน Messenger เพื่อแสดงข้อมูลที่ได้รับจากระบบ MQTT" data-en="Developed a web application using Django to receive data from an MQTT Broker through a specified topic and store the data in a database. Designed a Messenger-style user interface to display data received from the MQTT system.">พัฒนา Web Application ด้วย Django สำหรับรับข้อมูลจาก MQTT Broker ผ่าน Topic ที่กำหนด พร้อมจัดเก็บข้อมูลลงฐานข้อมูล และออกแบบ User Interface ให้มีรูปแบบคล้ายแอปพลิเคชัน Messenger เพื่อแสดงข้อมูลที่ได้รับจากระบบ MQTT</p><div class="stack">Python · Django · MQTT · HTML · CSS · Database</div></article>
+  </section>
+  <section class="card"><h2 data-th="กิจกรรมและการอบรม" data-en="Activities & Training">กิจกรรมและการอบรม</h2><ul><li data-th="2568 – อบรมกฎหมายแรงงาน" data-en="2025 – Labor Law Training">2568 – อบรมกฎหมายแรงงาน</li><li data-th="2548 – อบรมความปลอดภัยในการทำงานและสิ่งแวดล้อม" data-en="2005 – Occupational Safety and Environmental Training">2548 – อบรมความปลอดภัยในการทำงานและสิ่งแวดล้อม</li></ul></section>
+ </div>
+</div>
+<div class="footer">© 2026 Teerawong Srifa · Online Resume</div>
+</main>
+<script>
+function setLanguage(lang){
+ document.documentElement.lang=lang;
+ document.querySelectorAll('[data-th]').forEach(el=>{el.textContent=el.dataset[lang]});
+ document.getElementById('thBtn').classList.toggle('active',lang==='th');
+ document.getElementById('enBtn').classList.toggle('active',lang==='en');
+ document.title=lang==='th'?'ธีรวงศ์ ศรีฟ้า | Online Resume':'Teerawong Srifa | Online Resume';
+}
+</script>
+</body></html>
